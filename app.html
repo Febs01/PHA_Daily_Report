@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width,initial-scale=1"/>
+  <title>وقاية - لوحة التحكم</title>
+  <link rel="stylesheet" href="styles.css"/>
+</head>
+<body>
+  <div class="shell">
+    <aside class="sidebar no-print">
+      <div class="brand">
+        <img src="assets/template.jpeg" alt="logo"/>
+        <div>
+          <div class="t1">وقاية • الإشراف الأمني</div>
+          <div class="t2">Daily Supervision Security Report</div>
+        </div>
+      </div>
+
+      <div class="nav" id="nav"></div>
+
+      <div class="meta">
+        <div>المستخدم: <span id="meName"></span></div>
+        <div>الدور: <span id="meRole"></span></div>
+        <div style="margin-top:8px">
+          <button id="btnLogout" style="width:100%;padding:10px 12px;border-radius:12px;border:1px solid rgba(255,255,255,.12);background:#0f141d;color:#e8eef7;cursor:pointer;">تسجيل خروج</button>
+        </div>
+      </div>
+    </aside>
+
+    <main class="main">
+      <div class="topbar no-print">
+        <div class="right">
+          <span class="badge" id="now"></span>
+          <span class="badge">Offline</span>
+        </div>
+        <div class="right">
+          <button id="btnPrintCurrent" class="actions button" style="display:none">طباعة</button>
+        </div>
+      </div>
+
+      <div id="view"></div>
+    </main>
+  </div>
+
+  <script src="app.js"></script>
+<audio id='notifySound' src=''></audio></body>
+</html>

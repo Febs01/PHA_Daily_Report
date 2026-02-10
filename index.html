@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width,initial-scale=1"/>
+  <title>Wiqaih / وقاية - نظام الإشراف الأمني اليومي</title>
+  <link rel="stylesheet" href="styles.css"/>
+</head>
+<body>
+  <div class="shell" style="justify-content:center;align-items:center;padding:18px;">
+    <div class="card" style="width:min(520px,95vw);">
+      <div class="card-h">
+        <div style="display:flex;gap:10px;align-items:center;">
+          <img src="assets/template.jpeg" alt="logo" style="width:42px;height:42px;border-radius:12px;object-fit:cover"/>
+          <div>
+            <div style="font-weight:900;">نظام تقرير الإشراف الأمني اليومي</div>
+            <div style="font-size:12px;color:#666">Offline • Public Health Authority (وقاية)</div>
+          </div>
+        </div>
+      </div>
+      <div class="card-b">
+        <div class="grid2">
+          <div class="field">
+            <label>اسم المستخدم</label>
+            <input id="username" placeholder="مثال: sup_a1"/>
+          </div>
+          <div class="field">
+            <label>كلمة المرور</label>
+            <input id="password" type="password" placeholder="••••••••"/>
+          </div>
+        </div>
+        <div style="margin-top:12px" class="actions">
+          <button class="primary" id="btnLogin">تسجيل الدخول</button>
+          <button id="btnReset">إعادة ضبط بيانات الديمو</button>
+        </div>
+
+        <hr class="sep"/>
+
+        <div style="font-size:12px;color:#444;line-height:1.7">
+          <div style="font-weight:800;margin-bottom:6px;">حسابات تجريبية (يمكن تعديلها من مدير النظام):</div>
+          <ul style="margin:0;padding-right:18px">
+            <li>مدير النظام: <b>admin</b> / <b>admin123</b></li>
+            <li>مدير الأمن: <b>secmgr</b> / <b>1234</b></li>
+            <li>مشرف وردية A: <b>sup_a1</b> / <b>1234</b></li>
+            <li>مشرف وردية B: <b>sup_b1</b> / <b>1234</b></li>
+            <li>مشرف وردية C: <b>sup_c1</b> / <b>1234</b></li>
+          </ul>
+        </div>
+
+        <div id="loginMsg" style="margin-top:10px;color:#b01010;font-weight:700"></div>
+      </div>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
